@@ -6,12 +6,13 @@ public class AuthController {
 */
 package com.komal.taskmanager.controller;
 
+import org.springframework.web.bind.annotation.CrossOrigin;
 import com.komal.taskmanager.entity.User;
 import com.komal.taskmanager.service.AuthService;
 
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
-
+@CrossOrigin(origins = "http://localhost:5173")
 @RestController
 @RequestMapping("/api/auth")
 public class AuthController {

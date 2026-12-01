@@ -123,7 +123,7 @@ export default App
 */
 
 
-
+import Register from './components/Register'
 import { useEffect, useState } from 'react'
 import {
   createTask,
@@ -319,7 +319,7 @@ const sortedTasks = [...filteredTasks].sort((a, b) => {
   const pendingTasks = tasks.filter(
     (task) => task.status === 'PENDING'
   ).length
-
+return <Register />
   return (
     <div className="app-layout">
 
